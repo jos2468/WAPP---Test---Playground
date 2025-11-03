@@ -67,7 +67,7 @@
             return;
         }
 
-        fetch(`https://api.weatherapi.com/v1/search.json?key=539c86bb88c44da68c1230220242111&q=${query}`)
+        fetch(`/api/autocomplete?city=${query}`)
             .then(response => response.json())
             .then(data => {
                 const uniqueData = removeDuplicates(data); // Elimina duplicados
